@@ -53,7 +53,6 @@ Laboratuvar föyü kapsamındaki temel yapıya ek olarak aşağıdaki modüller 
 ## Proje Yapısı
 
 ```text
-```
 FitTrack/
 ├── app/
 │   ├── _layout.js              # Kök düzen (Font yükleme, ThemeProvider, AuthProvider, StatusBar)
@@ -92,7 +91,7 @@ FitTrack/
 │   └── notificationService.js  # Günlük hatırlatıcı, anlık ve test bildirimleri
 └── utils/
     └── calculations.js         # Tarih, süre, hız, kalori, Haversine, toplam ve rekor hesaplamaları
-
+```
 ## Kurulum ve Çalıştırma
 
 ### 1. Bağımlılıkları Yükleyin
