@@ -1,7 +1,6 @@
 import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
-import { Text } from "react-native";
 
 import { MarckScript_400Regular } from "@expo-google-fonts/marck-script";
 
@@ -14,17 +13,13 @@ import { ThemeProvider, useTheme } from "../context/ThemeContext";
 function RootNavigator() {
   const { colors, isDark, themeLoading } = useTheme();
 
-  const [fontsLoaded, error] = useFonts({
+  const [fontsLoaded, fontError] = useFonts({
     MarckScript_400Regular,
     Andika_400Regular,
     Andika_700Bold,
   });
 
-  if (error) {
-    return <Text>Fontlar yüklenemedi.</Text>;
-  }
-
-  if (!fontsLoaded || themeLoading) {
+  if ((!fontsLoaded && !fontError) || themeLoading) {
     return <Yukleniyor />;
   }
 
