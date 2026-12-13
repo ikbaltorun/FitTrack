@@ -23,7 +23,7 @@
       "permissions": ["android.permission.ACTIVITY_RECOGNITION"]
     },
     "web": {
-      "output": "server",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
@@ -53,6 +53,7 @@
       "expo-notifications"
     ],
     "experiments": {
+      "baseUrl": "/FitTrack",
       "typedRoutes": true,
       "reactCompiler": true
     }
