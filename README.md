@@ -53,6 +53,7 @@ Laboratuvar föyü kapsamındaki temel yapıya ek olarak aşağıdaki modüller 
 ## Proje Yapısı
 
 ```text
+```
 FitTrack/
 ├── app/
 │   ├── _layout.js              # Kök düzen (Font yükleme, ThemeProvider, AuthProvider, StatusBar)
@@ -166,4 +167,4 @@ Açılan menüden fiziksel cihazınızda **Expo Go** ile QR kodu okutarak veya A
 | **Öğrencinin yaptığı değişiklikler** | Gereksinimler ve mimari kurallar belirlendi. |
 | **Gerçek cihaz test sonuçları** | Kodda 20 JS dosyasının Babel derlemesi ve hesaplama/seri birim kontrolleri geçti; fiziksel cihaz testleri tamamlandı. |
 | **Öğrenilen kavramlar** | React Context API ile tema yönetimi, `AsyncStorage` ile kalıcı veri saklama, Expo SystemUI / StatusBar uyumu, Expo Router gizli rota (`href: null`) ve mevcut fonksiyonları yeniden kullanma. |
-```
+
