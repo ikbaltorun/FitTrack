@@ -167,3 +167,12 @@ Açılan menüden fiziksel cihazınızda **Expo Go** ile QR kodu okutarak veya A
 | **Gerçek cihaz test sonuçları** | Kodda 20 JS dosyasının Babel derlemesi ve hesaplama/seri birim kontrolleri geçti; fiziksel cihaz testleri tamamlandı. |
 | **Öğrenilen kavramlar** | React Context API ile tema yönetimi, `AsyncStorage` ile kalıcı veri saklama, Expo SystemUI / StatusBar uyumu, Expo Router gizli rota (`href: null`) ve mevcut fonksiyonları yeniden kullanma. |
 
+## Uygulama Ekran Görüntüleri
+
+| Ana Sayfa & Bildirim | Rozetler | Profil & Koyu Tema | Aktivite Geçmişi |
+| :---: | :---: | :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/3ef1b245-03b9-4622-bede-e2b5d2aa5e1d" width="200" /> | <img src="https://github.com/user-attachments/assets/529ca558-adfd-487a-9c50-458dae5841c2 " width="200" /> | <img src="https://github.com/user-attachments/assets/955027c2-27d9-4cd9-a368-60b63bcae5f7" width="200" /> | <img src="https://github.com/user-attachments/assets/06e41d10-6b60-44d5-8067-d6734a0bf4df" width="200" />
+
+
+
+
